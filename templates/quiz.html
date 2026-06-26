@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Love Quiz ❤️</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="quiz-card">
+
+<h1>❤️ Love Quiz ❤️</h1>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<h3 id="progressText">
+Question 1 of 6
+</h3>
+
+<h2 id="question"></h2>
+
+<div id="answers"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
