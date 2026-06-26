@@ -407,7 +407,7 @@ line4.style.opacity=1;
 
 setTimeout(()=>{
 
-credits.innerHTML="Created with ❤️ by Gaurav<br>Only for You";
+credits.innerHTML="Created with ❤️ <br>Only for You";
 
 credits.style.opacity=1;
 
